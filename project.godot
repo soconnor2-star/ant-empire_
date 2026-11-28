@@ -1,0 +1,19 @@
+; ANT EMPIRE - Godot 4 project
+config_version=5
+
+[application]
+config/name="ANT EMPIRE"
+run/main_scene="res://scenes/main.tscn"
+
+[display]
+window/size/viewport_width=960
+window/size/viewport_height=540
+window/size/window_width_override=960
+window/size/window_height_override=540
+window/stretch/mode="canvas_items"
+window/handheld/orientation=1
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.42, 0.68, 0.88, 1)
