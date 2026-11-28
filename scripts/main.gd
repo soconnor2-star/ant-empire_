@@ -196,10 +196,10 @@ func _draw_ant(pos: Vector2, color: Color, scale: float) -> void:
 	draw_circle(pos + Vector2(2, 0) * scale, 5.0 * scale, color)
 	draw_circle(pos + Vector2(9, -1) * scale, 3.5 * scale, color)
 
-func __draw_ellipse(center: Vector2, radius: Vector2, color: Color) -> void:
-	draw_set_transform(center)
-	draw_circle(Vector2.ZERO, radius.x, color)
-	draw_set_transform(Vector2.ZERO)
+func _draw_ellipse(center: Vector2, radius: Vector2, color: Color) -> void:
+	draw_set_transform(center, 0.0, radius)
+	draw_circle(Vector2.ZERO, 1.0, color)
+	draw_set_transform(Vector2.ZERO, 0.0, Vector2.ONE)
 
 func _draw_hud() -> void:
 	draw_rect(Rect2(14, 12, 340, 76), Color(0.08, 0.12, 0.10, 0.82), true)
