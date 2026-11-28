@@ -172,11 +172,11 @@ func _draw() -> void:
 		var p: Vector2 = item.pos
 		match int(item.stage):
 			0:
-				draw_ellipse(p, Vector2(5, 3), Color("#fff0cf"))
+				_draw_ellipse(p, Vector2(5, 3), Color("#fff0cf"))
 			1:
 				draw_circle(p, 5, Color("#f2d7a0"))
 			2:
-				draw_ellipse(p, Vector2(7, 4), Color("#d9c6a1"))
+				_draw_ellipse(p, Vector2(7, 4), Color("#d9c6a1"))
 	# Workers
 	for ant in workers:
 		_draw_ant(ant.pos, Color("#563020"), 0.72)
@@ -196,7 +196,7 @@ func _draw_ant(pos: Vector2, color: Color, scale: float) -> void:
 	draw_circle(pos + Vector2(2, 0) * scale, 5.0 * scale, color)
 	draw_circle(pos + Vector2(9, -1) * scale, 3.5 * scale, color)
 
-func _draw_ellipse(center: Vector2, radius: Vector2, color: Color) -> void:
+func __draw_ellipse(center: Vector2, radius: Vector2, color: Color) -> void:
 	draw_set_transform(center)
 	draw_circle(Vector2.ZERO, radius.x, color)
 	draw_set_transform(Vector2.ZERO)
